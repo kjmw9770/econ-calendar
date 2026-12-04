@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-26",
+  "version": "2026-12-05",
   "events": [
     {
       "id": "e1",
@@ -150,10 +150,10 @@
       "cat": "data",
       "name": "미국 고용보고서 (10월)",
       "detail": "비농업 고용 · 실업률",
-      "result": "",
+      "result": "비농업 +15921만명 · 실업률 4.0%",
       "consensus": "",
       "impact": "hi",
-      "done": false
+      "done": true
     },
     {
       "id": "e15",
